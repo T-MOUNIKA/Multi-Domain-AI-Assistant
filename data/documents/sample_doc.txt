@@ -1,0 +1,18 @@
+Multi-Domain AI Assistant Documentation
+
+This is a sample document for testing the RAG (Retrieval Augmented Generation) functionality.
+
+The assistant supports:
+1. Weather queries - Get current weather information for any city
+2. Document-based Q&A - Ask questions about uploaded documents
+3. Auto-routing - Automatically determines whether to use weather API or document search
+
+Features:
+- Built with LangGraph for workflow management
+- Uses OpenAI GPT models for natural language processing
+- ChromaDB for vector storage and similarity search
+- FastAPI for REST API endpoints
+
+Usage:
+Send POST requests to /ask endpoint with your questions.
+The system will automatically route to the appropriate domain.

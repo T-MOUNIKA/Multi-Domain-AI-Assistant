@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+langchain
+langgraph
+langchain-openai
+langchain-community
+chromadb
+pypdf
+python-dotenv
+requests
